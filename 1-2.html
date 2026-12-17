@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1-2 种群数量的变化 — 生物与环境 · 知识库</title>
+<meta name="description" content="第1章第2节「种群数量的变化」：知道种群“现在有多少”之后，还要追问“将来怎样变”。本节沿着观察—假设—建模—检验的路径，从细菌分裂的指数增长出发，建立“J”形与“S”形增长模型，理解环境容纳… 含 9 张知识卡。">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f3eee2">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="page page-section accent-jade">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<header class="site-header" data-site-header>
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="生物与环境 · 知识库 首页">
+      <span class="brand-mark"><svg class="brand-leaf" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><circle cx="22" cy="22" r="20.5" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><path d="M22 34V17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M22 23c-7.6 0-11.4-3.8-11.4-11.4 7.6 0 11.4 3.8 11.4 11.4Z" fill="currentColor" opacity=".9"/><path d="M22 28.5c0-6.8 3.8-10.6 10.6-10.6 0 6.8-3.8 10.6-10.6 10.6Z" fill="currentColor" opacity=".55"/><circle cx="22" cy="12.2" r="1.8" fill="currentColor"/></svg></span>
+      <span class="brand-words"><span class="brand-title">生物与环境</span><span class="brand-sub">知识库 · FIELD NOTES</span></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航"><a href="index.html">首页</a>
+<a href="knowledge-index.html">知识索引</a>
+<a href="interview.html">科学家访谈</a>
+<a href="about.html">关于</a></nav>
+    <form class="site-search" role="search" aria-label="站内检索" action="search.html" method="get">
+      <label class="sr-only" for="header-q">在全站检索</label>
+      <input id="header-q" name="q" type="search" placeholder="检索概念、术语…" autocomplete="off" spellcheck="false">
+      <button type="submit" aria-label="提交检索"><svg class="icon icon-search" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.6" cy="8.6" r="5.1" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m12.5 12.5 4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="site-search-label">检索</span></button>
+    </form>
+  </div>
+</header>
+<main id="main-content" class="site-main">
+<div class="container"><nav class="breadcrumb" aria-label="面包屑"><span class="crumb-sep" aria-hidden="true"></span><a href="index.html">首页</a><span class="crumb-sep" aria-hidden="true">/</span><a href="ch1.html">第1章 种群及其动态</a><span class="crumb-sep" aria-hidden="true">/</span><span class="crumb-current" aria-current="page">1-2 种群数量的变化</span></nav></div>
+<header class="section-hero accent-jade">
+  <div class="container section-hero-inner">
+    <div class="section-hero-main">
+      <p class="kicker"><a href="ch1.html">CHAPTER 01 · 种群及其动态</a><span class="kicker-sep" aria-hidden="true">/</span><span>SECTION 1-2</span></p>
+      <h1 class="section-title"><span class="section-title-no" aria-hidden="true">1-2</span><span>种群数量的变化</span></h1>
+      <p class="section-overview">知道种群“现在有多少”之后，还要追问“将来怎样变”。本节沿着观察—假设—建模—检验的路径，从细菌分裂的指数增长出发，建立“J”形与“S”形增长模型，理解环境容纳量K，并用酵母菌培养实验亲手描绘一条种群增长曲线。</p>
+      <div class="section-meta"><span>第 2 节</span><span>9 张知识卡</span><span>印刷页 p.7–12</span></div>
+    </div>
+    <aside class="focus-box accent-jade" id="section-focus" aria-labelledby="focus-title">
+      <p class="focus-kicker"><span class="focus-mark" aria-hidden="true">✦</span>本节聚焦</p>
+      <h2 id="focus-title" class="sr-only">本节聚焦</h2>
+      <ul><li>怎样建构种群增长的数学模型？</li><li>种群的数量是怎样变化的？</li></ul>
+    </aside>
+  </div>
+</header>
+<div class="container section-layout">
+  <aside class="section-toc" aria-label="本节目录">
+    <div class="toc-sticky">
+      <p class="toc-kicker">本节目录 <span>/ CONTENTS</span></p>
+      <h2 class="toc-heading">9 张知识卡</h2>
+      <ol class="toc-list">
+        <li><a href="#k-1-2-mathematical-model"><span class="toc-num">01</span><span class="toc-text"><span class="toc-title">数学模型与建构步骤</span><span class="toc-tag">科学方法</span></span></a></li>
+        <li><a href="#k-1-2-bacterial-growth"><span class="toc-num">02</span><span class="toc-text"><span class="toc-title">细菌分裂的指数增长模型</span></span></a></li>
+        <li><a href="#k-1-2-j-shaped-growth"><span class="toc-num">03</span><span class="toc-text"><span class="toc-title">“J”形增长与模型Nₜ=N₀×λᵗ</span></span></a></li>
+        <li><a href="#k-1-2-s-shaped-growth"><span class="toc-num">04</span><span class="toc-text"><span class="toc-title">“S”形增长与高斯大草履虫实验</span></span></a></li>
+        <li><a href="#k-1-2-carrying-capacity"><span class="toc-num">05</span><span class="toc-text"><span class="toc-title">环境容纳量（K值）</span></span></a></li>
+        <li><a href="#k-1-2-population-fluctuation"><span class="toc-num">06</span><span class="toc-text"><span class="toc-title">种群数量的波动</span></span></a></li>
+        <li><a href="#k-1-2-j-vs-s"><span class="toc-num">07</span><span class="toc-text"><span class="toc-title">“J”形与“S”形增长的对比辨析</span></span></a></li>
+        <li><a href="#k-1-2-yeast-experiment"><span class="toc-num">08</span><span class="toc-text"><span class="toc-title">培养液中酵母菌种群数量的变化</span><span class="toc-tag">探究·实践</span></span></a></li>
+        <li><a href="#k-1-2-mashijun"><span class="toc-num">09</span><span class="toc-text"><span class="toc-title">生态学巨匠马世骏</span><span class="toc-tag">科学家的故事</span></span></a></li>
+      </ol>
+      <div class="toc-links"><a href="ch1.html"><svg class="icon icon-arrow-back" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M16.5 10h-12M9.2 4.6 3.8 10l5.4 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> 回到第1章导览</a><a href="#section-focus">回到本节聚焦</a></div>
+    </div>
+  </aside>
+  <div class="section-content">
+    <div class="cards">
+<article class="card card--column" id="k-1-2-mathematical-model" data-type="method" aria-labelledby="title-k-1-2-mathematical-model">
+  <header class="card-head">
+    <div class="card-badges"><span class="badge badge--type type-method">方法</span><span class="badge badge--column"><span class="badge-dot" aria-hidden="true"></span>科学方法</span></div>
+    <div class="card-tools"><span class="card-index" aria-hidden="true">01 <span>/</span> 09</span><a class="card-permalink" href="#k-1-2-mathematical-model" aria-label="链接到卡片：数学模型与建构步骤"><span aria-hidden="true">#</span></a></div>
+  </header>
+  <h2 class="card-title" id="title-k-1-2-mathematical-model">数学模型与建构步骤</h2>
+  <p class="card-term"><span class="term-label">术语</span><span>数学模型</span></p>
+  <p class="card-oneliner">数学模型是用数学形式描述系统或性质的模型；建构时从观察提出问题、作出假设，到建立模型、检验修正。</p>
+  <div class="card-blocks">
+<p>描述、解释和预测种群数量变化，常常需要建立<strong>数学模型</strong>——用数学形式描述一个系统或它的性质。模型可以是一个公式，也可以是一条曲线图；二者都是对现实的简化，而不是现实本身。</p>
+<figure class="table-figure"><div class="table-scroll" role="region" aria-label="表格：表 1-2 建立数学模型的一般步骤（以细菌繁殖为例）" tabindex="0"><table><caption>表 1-2 建立数学模型的一般步骤（以细菌繁殖为例）</caption><thead><tr><th scope="col">步骤</th><th scope="col">做法</th><th scope="col">细菌实例</th></tr></thead><tbody><tr><td>观察研究对象，提出问题</td><td>观察现象，明确要解释或预测的问题</td><td>细菌每20 min分裂一代，如何计算n代后的数量？</td></tr>
+<tr><td>提出合理的假设</td><td>抓住主要因素，作出可检验的简化假设</td><td>营养和生存空间无限，种群增长不受密度影响</td></tr>
+<tr><td>建立数学模型</td><td>用适当的数学形式表达</td><td>Nₙ=2ⁿ</td></tr>
+<tr><td>检验或修正</td><td>通过实验、观察等检验并修正模型</td><td>观察、统计细菌数量，检验或修正模型</td></tr></tbody></table></div></figure>
+<p>公式与曲线各有长短：公式简洁、便于计算与推演；曲线更直观地显示增长趋势，但不易直接读出精确值。教材还提醒：同数学公式相比，曲线图表示的模型也有局限；模型是否可靠，要看假设是否成立、能否经实验检验。</p>
+<aside class="callout callout--warn" aria-label="易错提醒：模型不是事实"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>易错提醒</p><p class="callout-title">模型不是事实</p><p class="callout-text">由细菌分裂推出的公式和曲线，只是理想条件下对细菌数量增长的推测。真实种群受食物、空间、天敌、气候等制约，不会无限按公式增长；用实际数据检验并修正模型，是建模不可缺少的一步。</p></aside>
+  </div>
+  <footer class="card-foot">
+    <p class="card-pages"><span class="card-pages-label">教材依据</span> 印刷页 p.7–8</p>
+    <nav class="related" aria-label="关联卡片">
+      <span class="related-label">关联卡片</span>
+      <ul><li><a href="1-2.html#k-1-2-bacterial-growth"><span class="related-type">模型</span>细菌分裂的指数增长模型</a></li><li><a href="1-2.html#k-1-2-j-shaped-growth"><span class="related-type">模型</span>“J”形增长与模型Nₜ=N₀×λᵗ</a></li><li><a href="1-2.html#k-1-2-s-shaped-growth"><span class="related-type">模型</span>“S”形增长与高斯大草履虫实验</a></li></ul>
+    </nav>
+  </footer>
+</article>
+<article class="card" id="k-1-2-bacterial-growth" data-type="model" aria-labelledby="title-k-1-2-bacterial-growth">
+  <header class="card-head">
+    <div class="card-badges"><span class="badge badge--type type-model">模型</span></div>
+    <div class="card-tools"><span class="card-index" aria-hidden="true">02 <span>/</span> 09</span><a class="card-permalink" href="#k-1-2-bacterial-growth" aria-label="链接到卡片：细菌分裂的指数增长模型"><span aria-hidden="true">#</span></a></div>
+  </header>
+  <h2 class="card-title" id="title-k-1-2-bacterial-growth">细菌分裂的指数增长模型</h2>
+  <p class="card-term"><span class="term-label">术语</span><span>Nₙ=2ⁿ</span></p>
+  <p class="card-oneliner">营养和空间无限时，细菌每20 min分裂一代，第n代数量为Nₙ=2ⁿ；由它描出的曲线是“J”形增长的原型。</p>
+  <div class="card-blocks">
+<p>教材问题探讨设定：在营养和生存空间没有限制的条件下，某种细菌每<strong>20 min</strong>通过分裂繁殖一代。一个细菌分裂n代，第n代数量可写成<strong>Nₙ=2ⁿ</strong>（N代表细菌数量，n表示第几代）。</p>
+<figure class="formula"><div class="formula-expr" role="math" aria-label="Nₙ = 2ⁿ"><span class="formula-mark" aria-hidden="true">ƒ</span><span>Nₙ = 2ⁿ</span></div><figcaption>细菌分裂n代后的数量（理想条件）</figcaption><p class="formula-note">n为分裂代数，每20 min一代。该式假设营养和空间无限、种群增长不受密度影响。</p></figure>
+<figure class="table-figure"><div class="table-scroll" role="region" aria-label="表格：表 1-3 细菌分裂代数与数量（教材问题探讨）" tabindex="0"><table><caption>表 1-3 细菌分裂代数与数量（教材问题探讨）</caption><thead><tr><th scope="col">时间/min</th><th scope="col">0</th><th scope="col">20</th><th scope="col">40</th><th scope="col">60</th><th scope="col">80</th><th scope="col">100</th><th scope="col">120</th></tr></thead><tbody><tr><td>代数n</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>
+<tr><td>细菌数量/个</td><td>2⁰=1</td><td>2¹=2</td><td>2²=4</td><td>2³=8</td><td>2⁴=16</td><td>2⁵=32</td><td>2⁶=64</td></tr></tbody></table></div></figure>
+<p>若以时间为横轴、细菌数量为纵轴描点连线，会得到一条越来越陡的上升曲线。教材接着要求把时间扩展到0~180 min（约2⁰~2⁹），补全数据并画出细菌种群增长曲线——它是“J”形增长的原型。</p>
+<aside class="callout callout--example" aria-label="案例 · 计算：算一算（帮助理解）"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>案例 · 计算</p><p class="callout-title">算一算（帮助理解）</p><p class="callout-text">72 h=4 320 min，按20 min一代共分裂216代；由1个细菌产生的理论数量为2²¹⁶个。数值极其巨大，正说明“按固定倍数增长”不可能在有限空间里长期持续。</p></aside>
+<aside class="callout callout--warn" aria-label="易错提醒：注意"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>易错提醒</p><p class="callout-title">注意</p><p class="callout-text">2ⁿ中的n是代数，不是分钟数；不要把“72 h后”直接当成n=72。实际培养瓶中营养会消耗、代谢废物会积累，细菌数量不会一直按此式增长。</p></aside>
+  </div>
+  <footer class="card-foot">
+    <p class="card-pages"><span class="card-pages-label">教材依据</span> 印刷页 p.7–8</p>
+    <nav class="related" aria-label="关联卡片">
+      <span class="related-label">关联卡片</span>
+      <ul><li><a href="1-2.html#k-1-2-mathematical-model"><span class="related-type">方法</span>数学模型与建构步骤</a></li><li><a href="1-2.html#k-1-2-j-shaped-growth"><span class="related-type">模型</span>“J”形增长与模型Nₜ=N₀×λᵗ</a></li><li><a href="1-2.html#k-1-2-yeast-experiment"><span class="related-type">方法</span>培养液中酵母菌种群数量的变化</a></li></ul>
+    </nav>
+  </footer>
+</article>
+<article class="card" id="k-1-2-j-shaped-growth" data-type="model" aria-labelledby="title-k-1-2-j-shaped-growth">
+  <header class="card-head">
+    <div class="card-badges"><span class="badge badge--type type-model">模型</span></div>
+    <div class="card-tools"><span class="card-index" aria-hidden="true">03 <span>/</span> 09</span><a class="card-permalink" href="#k-1-2-j-shaped-growth" aria-label="链接到卡片：“J”形增长与模型Nₜ=N₀×λᵗ"><span aria-hidden="true">#</span></a></div>
+  </header>
+  <h2 class="card-title" id="title-k-1-2-j-shaped-growth">“J”形增长与模型Nₜ=N₀×λᵗ</h2>
+  <p class="card-term"><span class="term-label">术语</span><span>“J”形增长</span></p>
+  <p class="card-oneliner">食物与空间充裕、气候适宜、无天敌和竞争等理想条件下，种群数量每年以一定倍数增长，t年后Nₜ=N₀×λᵗ。</p>
+  <div class="card-blocks">
+<p>自然界中有些种群在理想条件下的增长形式与细菌相似：以时间为横轴、种群数量为纵轴，曲线大致呈“J”形，这种增长称为<strong>“J”形增长</strong>。</p>
+<p><strong>模型假设</strong>：食物和空间条件充裕、气候适宜、没有天敌和其他竞争物种等；种群的数量每年以一定的倍数增长，第二年的数量是第一年的λ倍。</p>
+<figure class="formula"><div class="formula-expr" role="math" aria-label="Nₜ = N₀ × λᵗ"><span class="formula-mark" aria-hidden="true">ƒ</span><span>Nₜ = N₀ × λᵗ</span></div><figcaption>“J”形增长的数学模型</figcaption><p class="formula-note">N₀为起始数量，t为时间（年），Nₜ为t年后该种群的数量，λ表示该种群数量是前一年种群数量的倍数。</p></figure>
+<figure class="figure"><div class="figure-frame"><img src="assets/figures/fig-1-growth-curves.svg" alt="同一直角坐标系中，横轴为时间、纵轴为种群数量：一条“J”形曲线持续加速上升；一条“S”形曲线先较快上升后趋缓，逼近水平虚线标示的K值；S形曲线中部拐点对应K/2，曲线与J形之间的差距标为环境阻力。坐标与曲线为示意，无具体数值。" loading="lazy" decoding="async" width="920" height="540"></div><figcaption>图 1-4 “J”形与“S”形增长曲线示意（重绘）</figcaption></figure>
+<p><strong>实例</strong>：1859年澳大利亚一位定居者放生24只野兔，一个世纪后其后代超过6亿只，造成植被破坏与水土流失，后来引入黏液瘤病毒才得到控制；20世纪30年代环颈雉被引入某岛屿，1937—1942年种群曲线也呈快速增长态势。</p>
+<aside class="callout callout--tip" aria-label="学习提示：λ怎么理解（帮助理解）"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>学习提示</p><p class="callout-title">λ怎么理解（帮助理解）</p><p class="callout-text">λ是“前一年数量的倍数”，不是增长率；λ=1时数量不变，λ＞1时增长，λ＜1时下降。Nₜ是t年后的数量，计算时指数t要放在λ上，别写成N₀×λ×t。</p></aside>
+<aside class="callout callout--warn" aria-label="易错提醒：易错"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>易错提醒</p><p class="callout-title">易错</p><p class="callout-text">“把一种生物引入新环境就一定会出现J形增长”并不成立：J形增长依赖理想条件；资源有限、天敌出现时增长会受限制。教材练习中的这一判断需要谨慎。</p></aside>
+  </div>
+  <footer class="card-foot">
+    <p class="card-pages"><span class="card-pages-label">教材依据</span> 印刷页 p.8–9</p>
+    <nav class="related" aria-label="关联卡片">
+      <span class="related-label">关联卡片</span>
+      <ul><li><a href="1-2.html#k-1-2-bacterial-growth"><span class="related-type">模型</span>细菌分裂的指数增长模型</a></li><li><a href="1-2.html#k-1-2-s-shaped-growth"><span class="related-type">模型</span>“S”形增长与高斯大草履虫实验</a></li><li><a href="1-2.html#k-1-2-j-vs-s"><span class="related-type">辨析</span>“J”形与“S”形增长的对比辨析</a></li></ul>
+    </nav>
+  </footer>
+</article>
+<article class="card" id="k-1-2-s-shaped-growth" data-type="model" aria-labelledby="title-k-1-2-s-shaped-growth">
+  <header class="card-head">
+    <div class="card-badges"><span class="badge badge--type type-model">模型</span></div>
+    <div class="card-tools"><span class="card-index" aria-hidden="true">04 <span>/</span> 09</span><a class="card-permalink" href="#k-1-2-s-shaped-growth" aria-label="链接到卡片：“S”形增长与高斯大草履虫实验"><span aria-hidden="true">#</span></a></div>
+  </header>
+  <h2 class="card-title" id="title-k-1-2-s-shaped-growth">“S”形增长与高斯大草履虫实验</h2>
+  <p class="card-term"><span class="term-label">术语</span><span>“S”形增长</span></p>
+  <p class="card-oneliner">资源和空间有限时，种群增长先快后慢，最终趋于稳定，曲线呈“S”形；高斯单独培养大草履虫的K值约为375个。</p>
+  <div class="card-blocks">
+<p>资源与空间总是有限的，种群不能一直按“J”形增长。当种群密度增大，种内竞争加剧，出生率降低、死亡率升高；当死亡率升高到与出生率相等时，增长停止，有时稳定在一定水平，曲线呈“S”形，称为<strong>“S”形增长</strong>。</p>
+<p><strong>高斯大草履虫实验</strong>：在0.5 mL培养液中放入5个大草履虫，每隔24 h统计一次数量，经反复实验得到曲线：第2、3天增长较快，第5天以后基本维持在375个左右。</p>
+<figure class="figure"><div class="figure-frame"><img src="assets/figures/fig-1-growth-curves.svg" alt="同一直角坐标系中，横轴为时间、纵轴为种群数量：“S”形曲线初期上升较慢，随后加快，接着增速放缓并趋于水平，水平虚线标K值，曲线中部拐点标K/2；另一条“J”形曲线持续上升作为对照；两线之间标环境阻力。" loading="lazy" decoding="async" width="920" height="540"></div><figcaption>图 1-4 “J”形与“S”形增长曲线示意（重绘）</figcaption></figure>
+<aside class="callout callout--insight" aria-label="深入理解：S形为什么会出现"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>深入理解</p><p class="callout-title">S形为什么会出现</p><p class="callout-text">起初个体少、资源相对充足，种群增长较快；随着密度上升，食物与空间竞争加剧，出生率下降、死亡率上升，增长逐渐放缓；当出生率与死亡率相等时，种群数量趋于稳定。可见种内竞争对种群数量起调节作用。</p></aside>
+<aside class="callout callout--warn" aria-label="易错提醒：易错"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>易错提醒</p><p class="callout-title">易错</p><p class="callout-text">“S”形增长不只适用于草履虫等单细胞生物，许多动物、植物、微生物种群在有限环境中都可见S形增长；S形也不是“达到K就绝对不动”，之后仍可能波动。</p></aside>
+  </div>
+  <footer class="card-foot">
+    <p class="card-pages"><span class="card-pages-label">教材依据</span> 印刷页 p.9–9</p>
+    <nav class="related" aria-label="关联卡片">
+      <span class="related-label">关联卡片</span>
+      <ul><li><a href="1-2.html#k-1-2-j-shaped-growth"><span class="related-type">模型</span>“J”形增长与模型Nₜ=N₀×λᵗ</a></li><li><a href="1-2.html#k-1-2-carrying-capacity"><span class="related-type">概念</span>环境容纳量（K值）</a></li><li><a href="1-2.html#k-1-2-j-vs-s"><span class="related-type">辨析</span>“J”形与“S”形增长的对比辨析</a></li><li><a href="1-2.html#k-1-2-yeast-experiment"><span class="related-type">方法</span>培养液中酵母菌种群数量的变化</a></li></ul>
+    </nav>
+  </footer>
+</article>
+<article class="card" id="k-1-2-carrying-capacity" data-type="concept" aria-labelledby="title-k-1-2-carrying-capacity">
+  <header class="card-head">
+    <div class="card-badges"><span class="badge badge--type type-concept">概念</span></div>
+    <div class="card-tools"><span class="card-index" aria-hidden="true">05 <span>/</span> 09</span><a class="card-permalink" href="#k-1-2-carrying-capacity" aria-label="链接到卡片：环境容纳量（K值）"><span aria-hidden="true">#</span></a></div>
+  </header>
+  <h2 class="card-title" id="title-k-1-2-carrying-capacity">环境容纳量（K值）</h2>
+  <p class="card-term"><span class="term-label">术语</span><span>环境容纳量</span></p>
+  <p class="card-oneliner">环境容纳量（K值）是一定环境条件所能维持的种群最大数量；K值随环境条件改变，保护与防治都可从K值入手。</p>
+  <div class="card-blocks">
+<p><strong>环境容纳量</strong>（K值）是指一定的环境条件所能维持的种群最大数量。高斯实验中大草履虫种群的K值为<strong>375个</strong>。K值不是固定不变的：同一种群在不同环境条件下，K值可能不同。</p>
+<p>教材以野生大熊猫为例：栖息地遭破坏后，食物减少、活动范围缩小，K值变小，这是野生大熊猫种群数量锐减的重要原因。建立自然保护区、给大熊猫更宽广的生存空间、改善栖息环境，从而提高环境容纳量，是保护大熊猫的根本措施。</p>
+<aside class="callout callout--example" aria-label="案例 · 计算：K值与现实生活（参考思路）"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>案例 · 计算</p><p class="callout-title">K值与现实生活（参考思路）</p><p class="callout-text">人口问题：若认为地球环境容纳量有限，就需控制出生率；若科技进步能通过育种、种植等提高作物产量，则可能提高K值。两种观点可并存，关键看技术能否可持续地提高资源供给并减少生态代价。鼠害防治：不能只靠捕杀，还要减少其食物与隐蔽场所、降低K值，才可能长期控制。</p></aside>
+<aside class="callout callout--warn" aria-label="易错提醒：注意"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>易错提醒</p><p class="callout-title">注意</p><p class="callout-text">K值不是“种群能达到的最大值”或“固定上限”，它取决于环境条件；同一物种在不同地点、不同年份的K值可能不同。接近K时，出生率降低、死亡率升高，而不是只有死亡率变化。教材练习中“同一湖泊鲢鱼和鲤鱼K值相同”等表述需辨析。</p></aside>
+  </div>
+  <footer class="card-foot">
+    <p class="card-pages"><span class="card-pages-label">教材依据</span> 印刷页 p.9–10</p>
+    <nav class="related" aria-label="关联卡片">
+      <span class="related-label">关联卡片</span>
+      <ul><li><a href="1-2.html#k-1-2-s-shaped-growth"><span class="related-type">模型</span>“S”形增长与高斯大草履虫实验</a></li><li><a href="1-2.html#k-1-2-population-fluctuation"><span class="related-type">概念</span>种群数量的波动</a></li><li><a href="1-3.html#k-1-3-population-applications"><span class="related-type">应用</span>种群研究的应用：保护、捕捞与防治</a></li></ul>
+    </nav>
+  </footer>
+</article>
+<article class="card" id="k-1-2-population-fluctuation" data-type="concept" aria-labelledby="title-k-1-2-population-fluctuation">
+  <header class="card-head">
+    <div class="card-badges"><span class="badge badge--type type-concept">概念</span></div>
+    <div class="card-tools"><span class="card-index" aria-hidden="true">06 <span>/</span> 09</span><a class="card-permalink" href="#k-1-2-population-fluctuation" aria-label="链接到卡片：种群数量的波动"><span aria-hidden="true">#</span></a></div>
+  </header>
+  <h2 class="card-title" id="title-k-1-2-population-fluctuation">种群数量的波动</h2>
+  <p class="card-term"><span class="term-label">术语</span><span>种群数量波动</span></p>
+  <p class="card-oneliner">多数种群数量随时间波动，特定条件下可爆发（蝗灾、鼠灾、赤潮），长期不利时会持续或急剧下降，甚至因近亲繁殖而衰退。</p>
+  <div class="card-blocks">
+<p>在自然界，少数种群能在一段时期内保持数量相对稳定（如某地野牛、狮），但多数种群数量总在<strong>波动</strong>中。某地区东亚飞蝗1913—1961年的数量一直处于不规则的波动状态；处于波动状态的种群，在某些特定条件下可能出现<strong>种群爆发</strong>，蝗灾、鼠灾、赤潮都是种群数量爆发增长的结果。</p>
+<p>当种群长久处于不利条件，如人类乱捕滥杀、栖息地破坏，数量会持续或急剧下降。种群延续需要一定个体数量为基础：种群过少时，可能因近亲繁殖等而衰退、消亡；多种鲸在遭过度捕捞后数量急剧下降，有的濒临灭绝。对已低于种群延续所需最小种群数量的物种，需采取有效的保护措施。</p>
+<figure class="table-figure"><div class="table-scroll" role="region" aria-label="表格：表 1-4 种群数量变化的几种表现" tabindex="0"><table><caption>表 1-4 种群数量变化的几种表现</caption><thead><tr><th scope="col">表现</th><th scope="col">含义/例子</th></tr></thead><tbody><tr><td>相对稳定</td><td>某地野牛、狮的种群数量往往比较稳定</td></tr>
+<tr><td>不规则波动</td><td>东亚飞蝗1913—1961年种群数量不规则波动</td></tr>
+<tr><td>爆发增长</td><td>蝗灾、鼠灾、赤潮等</td></tr>
+<tr><td>持续或急剧下降</td><td>人类乱捕滥杀、栖息地破坏；多种鲸数量急剧下降</td></tr>
+<tr><td>衰退与消亡风险</td><td>种群过少→近亲繁殖等→衰退、消亡</td></tr></tbody></table></div></figure>
+<aside class="callout callout--warn" aria-label="易错提醒：易错"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>易错提醒</p><p class="callout-title">易错</p><p class="callout-text">不要以为种群数量“要么稳定、要么按S形停在K值”。现实中波动是常态；K值也只是某一环境条件下的维持水平，不能理解为种群永远不超过它。</p></aside>
+  </div>
+  <footer class="card-foot">
+    <p class="card-pages"><span class="card-pages-label">教材依据</span> 印刷页 p.10–10</p>
+    <nav class="related" aria-label="关联卡片">
+      <span class="related-label">关联卡片</span>
+      <ul><li><a href="1-2.html#k-1-2-carrying-capacity"><span class="related-type">概念</span>环境容纳量（K值）</a></li><li><a href="1-3.html#k-1-3-predation"><span class="related-type">机制</span>捕食关系与其他生物因素</a></li><li><a href="1-3.html#k-1-3-density-dependent"><span class="related-type">辨析</span>密度制约因素与非密度制约因素</a></li></ul>
+    </nav>
+  </footer>
+</article>
+<article class="card" id="k-1-2-j-vs-s" data-type="comparison" aria-labelledby="title-k-1-2-j-vs-s">
+  <header class="card-head">
+    <div class="card-badges"><span class="badge badge--type type-comparison">辨析</span></div>
+    <div class="card-tools"><span class="card-index" aria-hidden="true">07 <span>/</span> 09</span><a class="card-permalink" href="#k-1-2-j-vs-s" aria-label="链接到卡片：“J”形与“S”形增长的对比辨析"><span aria-hidden="true">#</span></a></div>
+  </header>
+  <h2 class="card-title" id="title-k-1-2-j-vs-s">“J”形与“S”形增长的对比辨析</h2>
+  <p class="card-term"><span class="term-label">术语</span><span>J形与S形增长</span></p>
+  <p class="card-oneliner">“J”形增长对应资源无限的理想条件，“S”形增长出现在资源有限、种内竞争加剧的现实条件；两者可从条件、曲线和K值区分。</p>
+  <div class="card-blocks">
+<figure class="table-figure"><div class="table-scroll" role="region" aria-label="表格：表 1-5 “J”形增长与“S”形增长的比较" tabindex="0"><table><caption>表 1-5 “J”形增长与“S”形增长的比较</caption><thead><tr><th scope="col">比较项</th><th scope="col">“J”形增长</th><th scope="col">“S”形增长</th></tr></thead><tbody><tr><td>条件</td><td>食物和空间充裕、气候适宜、无天敌和竞争等</td><td>资源与空间有限，种群密度增大后种内竞争加剧</td></tr>
+<tr><td>数学/曲线特征</td><td>Nₜ=N₀×λᵗ；曲线持续加速上升</td><td>先快后慢，最终趋于稳定，K为环境容纳量</td></tr>
+<tr><td>成因</td><td>种群数量每年以一定倍数增长</td><td>出生率降低、死亡率升高；二者相等时增长停止</td></tr>
+<tr><td>实例</td><td>细菌、野兔、环颈雉（理想或入侵初期）</td><td>大草履虫培养、自然界多数有限环境中的种群</td></tr>
+<tr><td>K值</td><td>不适用（理论上无限增长）</td><td>有K值；K值随环境条件变化</td></tr></tbody></table></div></figure>
+<aside class="callout callout--warn" aria-label="易错提醒：常见误判"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>易错提醒</p><p class="callout-title">常见误判</p><p class="callout-text">“引入新环境一定J形”“S形只适用单细胞生物”“K有限所以增长到一定数量就保持稳定”“自然界种群都呈S形并在K值稳定”等说法都过于绝对。J形需要理想条件；S形可发生于多种生物；K值可变；多数种群实际还会波动。</p></aside>
+<aside class="callout callout--example" aria-label="案例 · 计算：鱼塘放苗的启示（参考思路）"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>案例 · 计算</p><p class="callout-title">鱼塘放苗的启示（参考思路）</p><p class="callout-text">放苗过密，竞争加剧、死亡率升高；过稀则资源和空间浪费。可依据S形增长与K值思路，把种群规模控制在增长较快且可持续的范围内，并结合投饵、水质和捕捞计划动态调整。教材未给唯一放养密度，这里提供分析角度。</p></aside>
+  </div>
+  <footer class="card-foot">
+    <p class="card-pages"><span class="card-pages-label">教材依据</span> 印刷页 p.8–10</p>
+    <nav class="related" aria-label="关联卡片">
+      <span class="related-label">关联卡片</span>
+      <ul><li><a href="1-2.html#k-1-2-j-shaped-growth"><span class="related-type">模型</span>“J”形增长与模型Nₜ=N₀×λᵗ</a></li><li><a href="1-2.html#k-1-2-s-shaped-growth"><span class="related-type">模型</span>“S”形增长与高斯大草履虫实验</a></li><li><a href="1-2.html#k-1-2-carrying-capacity"><span class="related-type">概念</span>环境容纳量（K值）</a></li><li><a href="1-2.html#k-1-2-population-fluctuation"><span class="related-type">概念</span>种群数量的波动</a></li></ul>
+    </nav>
+  </footer>
+</article>
+<article class="card card--column" id="k-1-2-yeast-experiment" data-type="method" aria-labelledby="title-k-1-2-yeast-experiment">
+  <header class="card-head">
+    <div class="card-badges"><span class="badge badge--type type-method">方法</span><span class="badge badge--column"><span class="badge-dot" aria-hidden="true"></span>探究·实践</span></div>
+    <div class="card-tools"><span class="card-index" aria-hidden="true">08 <span>/</span> 09</span><a class="card-permalink" href="#k-1-2-yeast-experiment" aria-label="链接到卡片：培养液中酵母菌种群数量的变化"><span aria-hidden="true">#</span></a></div>
+  </header>
+  <h2 class="card-title" id="title-k-1-2-yeast-experiment">培养液中酵母菌种群数量的变化</h2>
+  <p class="card-term"><span class="term-label">术语</span><span>抽样检测</span></p>
+  <p class="card-oneliner">在10 mL培养液中用血细胞计数板抽样检测酵母菌，连续7天记录并绘制曲线，观察种群数量随时间的变化。</p>
+  <div class="card-blocks">
+<p><strong>目的与原理</strong>：培养液中酵母菌数量大、逐个计数困难，可采用<strong>抽样检测</strong>：取少量培养液，在血细胞计数板上计数一定小方格内的酵母菌，再推算10 mL培养液中的总数，逐日观察其数量变化。<strong>材料用具</strong>：酵母菌、无菌马铃薯培养液或肉汤培养液、试管、血细胞计数板、滴管、显微镜等。<strong>变量分析</strong>：本探究的自变量是培养时间（连续观察7天），因变量是酵母菌种群数量（由计数推算），培养液种类、温度、接种量等应尽量保持一致。</p>
+<ol class="prose-list"><li>先将盖玻片盖在血细胞计数板的计数室上；用吸管吸取培养液，滴于盖玻片边缘，让培养液自行渗入。</li>
+<li>多余的培养液用滤纸吸去；稍待片刻，待酵母菌全部沉降到计数室底部。</li>
+<li>将计数板放在载物台中央，计数一个小方格内的酵母菌数量，再据此估算试管中酵母菌总数。</li>
+<li>盖玻片下培养液厚度为0.1 mm；教材要求推导“一个小方格内酵母菌数”换算成10 mL培养液总数的公式。</li>
+<li>从试管吸出培养液前轻轻振荡几次，使酵母菌分布均匀；若一个小方格内酵母菌过多难以数清，可稀释后再计数（教材以问题引导，属讨论参考思路）。</li></ol>
+<ul class="prose-list"><li>设计：连续观察7天，先估算10 mL培养液中初始数量N₀，逐日记录；设计记录表；教材以问题引导学生讨论是否需要对照、是否做重复实验，未给统一答案。</li>
+<li>数据处理：将7天数值画成曲线；汇报本组数据，计算每天全班各组数据的平均值并重绘曲线，与本小组曲线比较异同。</li>
+<li>结论方向（参考）：不同培养条件下曲线可能不同；酵母菌数量通常不会无限增长，常表现为先快速增长、随后趋缓或下降，具体以实验结果为准。影响增长的因素可能有营养消耗、代谢产物积累、空间和pH等。</li></ul>
+<aside class="callout callout--warn" aria-label="易错提醒：讨论·参考思路"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>易错提醒</p><p class="callout-title">讨论·参考思路</p><p class="callout-text">振荡：使菌体分布均匀，计数更具代表性。稀释：降低密度便于计数。压线菌：可事先约定统一规则（如只计相邻两边及其夹角上的个体），避免重复或遗漏。对照与重复：教材未给统一答案，应结合探究目的说明理由并在方案中落实，重复可减小偶然误差。</p></aside>
+<aside class="callout callout--tip" aria-label="学习提示：换算提示"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>学习提示</p><p class="callout-title">换算提示</p><p class="callout-text">若一个小方格内酵母菌数为a，需结合计数室小方格的面积与0.1 mm的深度求出该方格的体积，再按10 mL=10 cm³的比例放大；教材未印最终公式，关键是量纲统一、按取样体积比例换算，并注意单位换算。</p></aside>
+  </div>
+  <footer class="card-foot">
+    <p class="card-pages"><span class="card-pages-label">教材依据</span> 印刷页 p.11–11</p>
+    <nav class="related" aria-label="关联卡片">
+      <span class="related-label">关联卡片</span>
+      <ul><li><a href="1-2.html#k-1-2-bacterial-growth"><span class="related-type">模型</span>细菌分裂的指数增长模型</a></li><li><a href="1-2.html#k-1-2-s-shaped-growth"><span class="related-type">模型</span>“S”形增长与高斯大草履虫实验</a></li><li><a href="1-1.html#k-1-1-other-survey-methods"><span class="related-type">拓展</span>调查种群数量的其他方法</a></li></ul>
+    </nav>
+  </footer>
+</article>
+<article class="card card--column card--extension" id="k-1-2-mashijun" data-type="extension" aria-labelledby="title-k-1-2-mashijun">
+  <header class="card-head">
+    <div class="card-badges"><span class="badge badge--type type-extension">拓展</span><span class="badge badge--column"><span class="badge-dot" aria-hidden="true"></span>科学家的故事</span></div>
+    <div class="card-tools"><span class="card-index" aria-hidden="true">09 <span>/</span> 09</span><a class="card-permalink" href="#k-1-2-mashijun" aria-label="链接到卡片：生态学巨匠马世骏"><span aria-hidden="true">#</span></a></div>
+  </header>
+  <h2 class="card-title" id="title-k-1-2-mashijun">生态学巨匠马世骏</h2>
+  <p class="card-term"><span class="term-label">术语</span><span>马世骏</span></p>
+  <p class="card-oneliner">马世骏从蝗灾防治起步，提出“改治结合、根除蝗害”与“整体、协调、循环、自生”等生态思想，把系统整体观带入生态学。</p>
+  <div class="card-blocks">
+<p>马世骏是我国生态学研究的奠基人之一。1952年初，他从国外留学归来不久，就承担了解决我国蝗灾问题的科研任务：深入飞蝗发生区，调查蝗区自然环境、飞蝗种群数量动态与迁移扩散行为，并结合我国上千年蝗灾记录，逐步搞清蝗灾形成的过程与原因。</p>
+<p>他提出从系统整体调控着眼，运用“<strong>改治结合、根除蝗害</strong>”的战略：一方面用化学防治和生物防治降低蝗虫密度，另一方面改造飞蝗发生区，如修筑堤坝、控制水位、耕垦湖滩荒地等，使大面积蝗害得以防治。</p>
+<aside class="callout callout--insight" aria-label="深入理解：从治蝗到生态工程"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>深入理解</p><p class="callout-title">从治蝗到生态工程</p><p class="callout-text">马世骏把生态学理解为协调生物与环境、个体与整体之间辩证关系的科学，强调综合、平衡与和谐；他提出“<strong>整体、协调、循环、自生</strong>”等生态工程基本原理，以及“生态经济学”“社会—经济—自然复合生态系统”等观点。</p></aside>
+<aside class="callout callout--tip" aria-label="学习提示：与本章的联系"><p class="callout-kicker"><span class="callout-dot" aria-hidden="true"></span>学习提示</p><p class="callout-title">与本章的联系</p><p class="callout-text">蝗灾是种群爆发式增长的典型；治理蝗灾不能只依赖化学农药，还要从环境条件与种群动态入手综合治理。这与本节“种群数量波动”和下一节“影响种群数量变化的因素”直接呼应。</p></aside>
+  </div>
+  <footer class="card-foot">
+    <p class="card-pages"><span class="card-pages-label">教材依据</span> 印刷页 p.12–12</p>
+    <nav class="related" aria-label="关联卡片">
+      <span class="related-label">关联卡片</span>
+      <ul><li><a href="1-2.html#k-1-2-population-fluctuation"><span class="related-type">概念</span>种群数量的波动</a></li><li><a href="1-3.html#k-1-3-population-applications"><span class="related-type">应用</span>种群研究的应用：保护、捕捞与防治</a></li><li><a href="1-3.html#k-1-3-cyclic-causality"><span class="related-type">方法</span>思维训练：分析循环因果关系</a></li></ul>
+    </nav>
+  </footer>
+</article>
+    </div>
+    <nav class="pager" aria-label="翻页">
+  <a class="pager-link pager-prev" href="1-1.html"><span class="pager-dir" aria-hidden="true"><svg class="icon icon-arrow-back" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M16.5 10h-12M9.2 4.6 3.8 10l5.4 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="pager-copy"><span class="pager-kicker">上一节 · 1-1</span><span class="pager-title">种群的数量特征</span></span></a>
+  <a class="pager-link pager-next" href="1-3.html"><span class="pager-copy"><span class="pager-kicker">下一节 · 1-3</span><span class="pager-title">影响种群数量变化的因素</span></span><span class="pager-dir" aria-hidden="true"><svg class="icon icon-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3.5 10h12M10.8 4.6 16.2 10l-5.4 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+</nav>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <span class="footer-mark"><svg class="brand-leaf" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><circle cx="22" cy="22" r="20.5" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><path d="M22 34V17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M22 23c-7.6 0-11.4-3.8-11.4-11.4 7.6 0 11.4 3.8 11.4 11.4Z" fill="currentColor" opacity=".9"/><path d="M22 28.5c0-6.8 3.8-10.6 10.6-10.6 0 6.8-3.8 10.6-10.6 10.6Z" fill="currentColor" opacity=".55"/><circle cx="22" cy="12.2" r="1.8" fill="currentColor"/></svg></span>
+      <p class="footer-title">生物与环境 <span>知识库</span></p>
+      <p class="footer-motto">把课本里的概念，放回真实的自然现场。</p>
+      <p class="footer-edition">普通高中教科书 · 生物学 · 选择性必修2<br>依据 2017 年版普通高中生物学课程标准编写 · 2019 年审核通过</p>
+    </div>
+    <nav class="footer-col" aria-label="页脚导航">
+      <h2>翻阅</h2>
+      <ul><li><a href="index.html">首页</a></li><li><a href="knowledge-index.html">知识索引</a></li><li><a href="search.html">全站检索</a></li><li><a href="interview.html">科学家访谈</a></li><li><a href="about.html">关于本站</a></li></ul>
+    </nav>
+    <div class="footer-col footer-note">
+      <h2>关于这份笔记</h2>
+      <p>依据人教版高中生物学选择性必修 2《生物与环境》整理改写，供学习与复习使用。</p>
+      <p class="footer-fine">非官方学习资源 · 图示为原创示意重绘，非教材原图。<a href="about.html#copyright">版权与来源说明 →</a></p>
+    </div>
+  </div>
+  <div class="container footer-base">
+    <span>自然志 · 野外手册 / FIELD NOTES</span>
+    <span>v1.0.0 · 离线可用 · 无外部请求</span>
+  </div>
+</footer>
+</body>
+</html>

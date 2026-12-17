@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>检索 — 生物与环境 · 知识库</title>
+<meta name="description" content="检索《生物与环境》知识库：按关键词、章和类型查找全部知识卡，支持中文词组、英文缩写、全半角与 CO₂ 写法。">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f3eee2">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="page page-search accent-jade">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<header class="site-header" data-site-header>
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="生物与环境 · 知识库 首页">
+      <span class="brand-mark"><svg class="brand-leaf" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><circle cx="22" cy="22" r="20.5" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><path d="M22 34V17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M22 23c-7.6 0-11.4-3.8-11.4-11.4 7.6 0 11.4 3.8 11.4 11.4Z" fill="currentColor" opacity=".9"/><path d="M22 28.5c0-6.8 3.8-10.6 10.6-10.6 0 6.8-3.8 10.6-10.6 10.6Z" fill="currentColor" opacity=".55"/><circle cx="22" cy="12.2" r="1.8" fill="currentColor"/></svg></span>
+      <span class="brand-words"><span class="brand-title">生物与环境</span><span class="brand-sub">知识库 · FIELD NOTES</span></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航"><a href="index.html">首页</a>
+<a href="knowledge-index.html">知识索引</a>
+<a href="interview.html">科学家访谈</a>
+<a href="about.html">关于</a></nav>
+    <form class="site-search" role="search" aria-label="站内检索" action="search.html" method="get">
+      <label class="sr-only" for="header-q">在全站检索</label>
+      <input id="header-q" name="q" type="search" placeholder="检索概念、术语…" autocomplete="off" spellcheck="false">
+      <button type="submit" aria-label="提交检索"><svg class="icon icon-search" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.6" cy="8.6" r="5.1" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m12.5 12.5 4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="site-search-label">检索</span></button>
+    </form>
+  </div>
+</header>
+<main id="main-content" class="site-main">
+<header class="search-hero container" aria-labelledby="search-title">
+  <p class="kicker"><span class="kicker-line" aria-hidden="true"></span>检索 / SEARCH</p>
+  <h1 id="search-title">带着问题，<br>回到书中。</h1>
+  <p class="search-lede">输入一个术语、英文缩写或章节名。检索范围是全部知识卡与四章概览；结果会把你带回原文所在的那张卡。</p>
+  <form id="search-form" class="search-panel" role="search" aria-label="全站检索表单" action="search.html" method="get">
+    <div class="search-field">
+      <label class="sr-only" for="search-q">检索关键词</label>
+      <span class="search-icon" aria-hidden="true"><svg class="icon icon-search" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.6" cy="8.6" r="5.1" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m12.5 12.5 4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+      <input id="search-q" name="q" type="search" placeholder="例如：能量流动、CO₂、生态工程…" autocomplete="off" spellcheck="false" enterkeyhint="search">
+      <button class="btn btn-primary" type="submit">检索 <svg class="icon icon-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3.5 10h12M10.8 4.6 16.2 10l-5.4 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <div class="search-filters">
+      <div class="filter"><label for="search-chapter">按章筛选</label><select id="search-chapter" name="chapter"><option value="">全部章节</option>
+        <option value="ch1">第1章 · 种群及其动态</option>
+        <option value="ch2">第2章 · 群落及其演替</option>
+        <option value="ch3">第3章 · 生态系统及其稳定性</option>
+        <option value="ch4">第4章 · 人与环境</option>
+        <option value="interview">卷首 · 科学家访谈</option>
+      </select></div>
+      <div class="filter"><label for="search-type">按类型筛选</label><select id="search-type" name="type"><option value="">全部类型</option>
+        <option value="concept">概念</option>
+        <option value="mechanism">机制</option>
+        <option value="model">模型</option>
+        <option value="method">方法</option>
+        <option value="comparison">辨析</option>
+        <option value="application">应用</option>
+        <option value="extension">拓展</option>
+        <option value="overview">章概览</option>
+      </select></div>
+      <p class="search-hint">支持中文词组、英文缩写与全半角；按 Enter 可将检索条件写入地址。</p>
+    </div>
+  </form>
+  <noscript><div class="search-noscript"><strong>搜索需要启用 JavaScript。</strong> 你仍然可以直接浏览 <a href="knowledge-index.html">知识索引</a> 或从 <a href="index.html">章节目录</a> 开始阅读；正文页面不受影响。</div></noscript>
+</header>
+<section class="search-stage container" aria-labelledby="search-results-heading">
+  <div class="search-stage-head"><h2 id="search-results-heading">检索结果</h2><p id="search-status" class="search-status" role="status" aria-live="polite" aria-atomic="true"></p></div>
+  <div id="search-banner" class="search-banner" role="note" hidden></div>
+  <div id="search-error" class="search-error" role="alert" hidden><strong>检索暂时不可用。</strong><span> 索引文件没有成功加载。你仍然可以</span><a href="knowledge-index.html">前往知识索引</a><span> 按章查找全部卡片。</span></div>
+  <div id="search-empty" class="search-empty">
+    <p class="empty-kicker">开始检索 / START HERE</p>
+    <h2>从哪儿找起？</h2>
+    <p>输入知识卡标题、核心术语或章节名；也可以从这些主题开始：</p>
+    <div class="search-chips"><button type="button" class="chip search-suggestion" data-query="种群密度">种群密度</button><button type="button" class="chip search-suggestion" data-query="环境容纳量">环境容纳量</button><button type="button" class="chip search-suggestion" data-query="非生物因素">非生物因素</button><button type="button" class="chip search-suggestion" data-query="群落（生物群落）">群落（生物群落）</button><button type="button" class="chip search-suggestion" data-query="群落类型">群落类型</button><button type="button" class="chip search-suggestion" data-query="群落演替">群落演替</button><button type="button" class="chip search-suggestion" data-query="生态系统">生态系统</button><button type="button" class="chip search-suggestion" data-query="生态系统的能量流动">生态系统的能量流动</button></div>
+    <p class="empty-links">或者直接翻阅 <a href="knowledge-index.html">知识索引</a>，按章、节查看全部 181 张知识卡。</p>
+  </div>
+  <div id="search-noresult" class="search-noresult" hidden>
+    <p class="empty-kicker">没有找到 / NO MATCH</p>
+    <h2>换个词，或把范围放宽。</h2>
+    <p id="search-noresult-text"></p>
+    <div id="search-noresult-suggestions" class="search-chips"></div>
+    <p class="empty-links">可以试试减少关键词、换用教材里的术语，或到 <a href="knowledge-index.html">知识索引</a> 按章查阅。</p>
+  </div>
+  <ol id="search-results" class="search-results" aria-label="检索结果列表"></ol>
+  <div class="search-more"><button id="search-more" class="btn btn-ghost" type="button" hidden>显示全部结果</button><p id="search-more-note" class="search-more-note" hidden></p></div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <span class="footer-mark"><svg class="brand-leaf" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><circle cx="22" cy="22" r="20.5" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><path d="M22 34V17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M22 23c-7.6 0-11.4-3.8-11.4-11.4 7.6 0 11.4 3.8 11.4 11.4Z" fill="currentColor" opacity=".9"/><path d="M22 28.5c0-6.8 3.8-10.6 10.6-10.6 0 6.8-3.8 10.6-10.6 10.6Z" fill="currentColor" opacity=".55"/><circle cx="22" cy="12.2" r="1.8" fill="currentColor"/></svg></span>
+      <p class="footer-title">生物与环境 <span>知识库</span></p>
+      <p class="footer-motto">把课本里的概念，放回真实的自然现场。</p>
+      <p class="footer-edition">普通高中教科书 · 生物学 · 选择性必修2<br>依据 2017 年版普通高中生物学课程标准编写 · 2019 年审核通过</p>
+    </div>
+    <nav class="footer-col" aria-label="页脚导航">
+      <h2>翻阅</h2>
+      <ul><li><a href="index.html">首页</a></li><li><a href="knowledge-index.html">知识索引</a></li><li><a href="search.html">全站检索</a></li><li><a href="interview.html">科学家访谈</a></li><li><a href="about.html">关于本站</a></li></ul>
+    </nav>
+    <div class="footer-col footer-note">
+      <h2>关于这份笔记</h2>
+      <p>依据人教版高中生物学选择性必修 2《生物与环境》整理改写，供学习与复习使用。</p>
+      <p class="footer-fine">非官方学习资源 · 图示为原创示意重绘，非教材原图。<a href="about.html#copyright">版权与来源说明 →</a></p>
+    </div>
+  </div>
+  <div class="container footer-base">
+    <span>自然志 · 野外手册 / FIELD NOTES</span>
+    <span>v1.0.0 · 离线可用 · 无外部请求</span>
+  </div>
+</footer>
+<script src="assets/js/search-core.js"></script>
+<script src="assets/js/search-index.js"></script>
+<script src="assets/js/search-page.js"></script>
+</body>
+</html>
